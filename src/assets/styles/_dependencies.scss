@@ -1,0 +1,18 @@
+@use "variables" as theme;
+
+@layer reset, bootstrap, base, overrides, components;
+
+$primary: theme.$bold;
+$secondary: theme.$highlight;
+$body-bg: theme.$bg;
+$body-color: theme.$main;
+
+$font-family-sans-serif: theme.$font-family-sans-serif;
+$font-family-base: theme.$font-family-sans-serif;
+$headings-font-family: theme.$font-family-serif;
+
+@import "../../../node_modules/@fortawesome/fontawesome-free/css/all.min.css";
+
+@layer bootstrap {
+  @import "bootstrap/scss/bootstrap";
+}

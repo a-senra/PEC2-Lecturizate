@@ -1,0 +1,18 @@
+@use "sass:color";
+
+$font-family-sans-serif: "Averia Libre", sans-serif;
+$font-family-serif: "Pangolin", serif;
+$font-subtitle: "Homemade Apple", serif;
+$font-logo: "Rubik Spray Paint", serif;
+
+$bold: #188854;
+$highlight: #e94833;
+$title: #fffcfb;
+$bg: #fffbf1;
+$main: #272423;
+
+$mqMinWidth: 420px;
+
+@function proportional-translate($numMin: -1rem, $numMax: -1vh) {
+  @return clamp($numMin, $numMax, -0.1rem);
+}

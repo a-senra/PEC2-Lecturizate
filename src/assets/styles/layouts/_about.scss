@@ -1,0 +1,41 @@
+@use "../variables";
+
+@layer components {
+  blockquote {
+    margin-top: 1em;
+    font-size: calc(1.5em + 1vw);
+    font-family: variables.$font-family-serif;
+
+    :has(~ p) {
+      margin: 0;
+    }
+  }
+
+  .about-body :is(b, i, blockquote) {
+    color: variables.$bold;
+  }
+
+  ol li::before {
+    color: variables.$highlight;
+    font-size: calc(1em + 1vw);
+    font-weight: bold;
+    transform: translateY(variables.proportional-translate());
+  }
+
+  @media (height >= 27em) {
+    @container cont-l (width >= 42em) {
+      .about-body {
+        margin-left: 25vw;
+        margin-right: 25vw;
+      }
+
+      .citas p {
+        font-size: calc(0.5em + 1vw);
+      }
+
+      ol li::before {
+        transform: translateY(variables.proportional-translate(-1em, -2vh));
+      }
+    }
+  }
+}

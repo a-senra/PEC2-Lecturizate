@@ -1,0 +1,47 @@
+<!doctype html>
+
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Averia+Libre:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Homemade+Apple&family=Pangolin&family=Rubik+Spray+Paint&display=swap"
+      rel="stylesheet"
+    />
+    <link href="./assets/styles/main.scss" rel="stylesheet" />
+
+    <!-- do not remove this line! -->
+    <title>UOC Boilerplate</title>
+  </head>
+  <body class="min-vh-100 d-flex flex-column">
+    <include src="./views/header.html"></include>
+
+    <main class="home cont">
+      <div class="poster">
+        <h1 class="animate__animated animate__fadeInTopRight heading">
+          Jornadas Literarias
+        </h1>
+        <div class="date animate__animated fadeInBottomRight">
+          <p>26 de noviembre de 2026</p>
+        </div>
+        <div class="about animate__animated fadeIn">
+          <p>
+            Lecturízate es un evento donde escritores locales y ciudadanos de
+            Gearis celebran su patrimonio literario. Ponencias, feria, ¡y
+            concurso!
+          </p>
+        </div>
+        <img
+          src="./assets/images/poster.webp"
+          alt="poster de lecturízate"
+          class="animate__animated animate__fadeInDown"
+        />
+      </div>
+    </main>
+
+    <include src="./views/footer.html"></include>
+    <script type="module" src="/src/assets/scripts/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,140 @@
+<!doctype html>
+
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <base href="../" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Averia+Libre:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Homemade+Apple&family=Pangolin&family=Rubik+Spray+Paint&display=swap"
+      rel="stylesheet"
+    />
+
+    <link href="../assets/styles/main.scss" rel="stylesheet" />
+    <!-- do not remove this line! -->
+    <title>Sobre Nosotros</title>
+  </head>
+  <body class="min-vh-100 d-flex flex-column">
+    <include src="./views/header.html"></include>
+
+    <main class="cont">
+      <div
+        class="position-relative overflow-hidden"
+        style="height: clamp(15rem, 40vw, 24rem)"
+      >
+        <img
+          src="../assets/images/img1.webp"
+          alt="Imagen de heroe"
+          class="position-absolute top-0 start-0 w-100 h-100 object-fit-cover"
+        />
+
+        <div
+          class="position-absolute top-50 start-50 translate-middle w-100 px-3 text-center text-white"
+        >
+          <h1 class="heading text-white">¿Quienes somos?</h1>
+        </div>
+      </div>
+
+      <div class="d-flex flex-column gap-4 px-lg-5 about-body">
+        <div class="container py-lg-2 mx-lg-5">
+          <div class="row citas">
+            <div class="col-md-5">
+              <blockquote>Ábrete, Culturízate, ¡Lecturízate!</blockquote>
+            </div>
+
+            <div class="col-md-6 my-4">
+              <p>
+                La Asociación Chat Noir por la cultura y el ayuntamiento de
+                Gearis traen esta iniciativa para fomentar la lectura y
+                escritura en el territorio.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <hr
+          class="container py-lg-2 border-top border-2 border-dark border-opacity-100"
+        />
+
+        <div class="container py-2">
+          <ol class="list-group list-group-numbered">
+            <li
+              class="list-group-item border-0 d-flex justify-content-between align-items-start"
+            >
+              <div class="ms-2 me-auto">
+                <div class="fw-bold">Información</div>
+                <b>Lecturízate</b> se llevará a cabo en la Casa de la Cultura de
+                Gearis (Calle Santo Amaunator 12, 600923, Gearis), y las puertas
+                estarás abiertas desde las 10:00, y se cerrarán a las 21:00 tras
+                el acto de cierre. Es de entrada gratuita. El evento cuenta con
+                dos partes: una parte de feria con puestos de distintas
+                librerías locales, y otra de ponencias por parte de expertos en
+                la palabra escrita.
+              </div>
+            </li>
+            <li
+              class="list-group-item border-0 d-flex justify-content-between align-items-start"
+            >
+              <div class="ms-2 me-auto">
+                <div class="fw-bold">Normas del evento</div>
+                No se permitirán ni fotos ni videos durante las ponencias, y
+                tampoco se podrá entrar al salón de actos con comida o bebida.
+                En caso de ser por motivos médicos, les rogamos que consulten
+                con nuestros voluntarios fácilmente identificables por la
+                camiseta y tarjeta del evento.
+              </div>
+            </li>
+            <li
+              class="list-group-item border-0 d-flex justify-content-between align-items-start"
+            >
+              <div class="ms-2 me-auto">
+                <div class="fw-bold">Concurso</div>
+                Las obras nominadas al premio de el Certámen Literario
+                <b>Chat Noir</b> podrán recibir la votación del público en el
+                mismo evento. Habrá unas cajas con voluntarios a las puertas del
+                salón actos donde se podrá votar la obra favorecida.
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <hr
+          class="container py-lg-2 border-top border-2 border-dark border-opacity-100"
+        />
+
+        <div class="container py-lg-2">
+          <blockquote>Un paso adelante en un Gearis más diverso</blockquote>
+          <p>
+            <b>Lecturízate</b> nace como una iniciativa de la Asociación
+            <b>Chat Noir</b> para promover la cultura escrita local entre sus
+            lugareños, acercando a escritores y lectores con ponencias de
+            interés. Es la firme creencia de la asociación que la lectura no
+            solo abre la mente, si no también tiende puentes. Así pues, tiene un
+            compromiso por acercar al territorio de Gearis obras que expongan
+            realidades diversas, con razón de origen, raza, clase social,
+            diversidad sexual y de género, y capacidades físicas.
+          </p>
+
+          <img
+            src="../assets/images/img2.webp"
+            alt="imagen de un aula"
+            class="rounded"
+          />
+
+          <p>
+            Demostrando que en Gearis se crea cultura impactante y diversa
+            pretendemos impactar positivamente en nuestros vecinos. Tanto como
+            si eres aficionado a palabra escrita, como un novato en ella, te
+            invitamos cordialmente a visitar la <i>Casa de la Cultura</i> el
+            próximo 26 de Noviembre.
+          </p>
+        </div>
+      </div>
+    </main>
+
+    <include src="./views/footer.html"></include>
+    <script type="module" src="/src/assets/scripts/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,50 @@
+@use "../variables";
+
+@layer components {
+  .jornadas {
+    color: black;
+
+    div {
+      display: block;
+      justify-content: center;
+    }
+
+    h1 {
+      color: variables.$main;
+      font-size: calc(1em + 3vw);
+      padding-top: 1em;
+    }
+
+    h2 {
+      font-size: calc(1em + 1vw);
+      margin-bottom: 0.5em;
+      margin-top: 0.5em;
+    }
+  }
+
+  .speakers {
+    justify-content: center;
+    padding: 3em 2em;
+    text-align: center;
+    flex: 0 0 33%;
+
+    > :is(h2, p:nth-of-type(2)) {
+      color: variables.$bold;
+      font-weight: 400;
+    }
+  }
+
+  @supports (display: flex) {
+    @media (height >= 27em) {
+      @container cont-l (width >= 42em) {
+        main.cont > .jornadas {
+          padding-left: calc(0.5em + 1vw);
+          padding-right: calc(0.5em + 1vw);
+          display: flex;
+          flex-flow: row wrap;
+          justify-content: center;
+        }
+      }
+    }
+  }
+}
