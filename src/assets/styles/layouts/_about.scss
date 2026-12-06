@@ -3,7 +3,7 @@
 @layer components {
   blockquote {
     margin-top: 1em;
-    font-size: calc(1.5em + 1vw);
+    font-size: calc(2em + 1vw);
     font-family: variables.$font-family-serif;
 
     :has(~ p) {
@@ -14,16 +14,19 @@
   .about-body :is(b, i, blockquote) {
     color: variables.$bold;
   }
+  li {
+    font-size: 1.5em;
+  }
 
   ol li::before {
     color: variables.$highlight;
-    font-size: calc(1em + 1vw);
+    font-size: 2em;
     font-weight: bold;
     transform: translateY(variables.proportional-translate());
   }
 
   @media (height >= 27em) {
-    @container cont-l (width >= 42em) {
+    @container cont-l (width >= 62em) {
       .about-body {
         margin-left: 25vw;
         margin-right: 25vw;
@@ -34,7 +37,7 @@
       }
 
       ol li::before {
-        transform: translateY(variables.proportional-translate(-1em, -2vh));
+        transform: translateY(variables.proportional-translate(-1em, -1vh));
       }
     }
   }

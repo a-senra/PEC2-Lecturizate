@@ -17,7 +17,7 @@
   .navbar-brand {
     color: variables.$highlight;
     font-family: variables.$font-logo;
-    font-size: 1.75rem;
+    font-size: 1.75em;
 
     :is(:focus, :hover) {
       color: black;
@@ -58,6 +58,10 @@
 
   h1 {
     font-size: calc(1em + 7vw);
+  }
+
+  p {
+    font-size: 1.3em;
   }
 }
 
@@ -117,7 +121,7 @@
             grid-row: 3 / 3;
             padding: 1.5em;
             z-index: 2;
-            font-size: calc(0.2em + 1vw);
+            font-size: calc(0.4em + 1vw);
             margin-bottom: initial;
             align-self: center;
             corner-shape: superellipse(-1);

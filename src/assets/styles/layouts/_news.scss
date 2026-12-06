@@ -35,7 +35,8 @@
         }
 
         .news {
-          max-width: 45vw;
+          min-width: 45vw;
+          min-height: 27vh;
 
           img {
             object-fit: cover;
